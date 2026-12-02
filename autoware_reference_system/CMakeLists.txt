@@ -41,10 +41,6 @@ if(${FRAMEWORK} STREQUAL ros)
   add_benchmark_executable(autoware_default_multithreaded
     src/ros2/executor/autoware_default_multithreaded.cpp)
 
-  # Static Single Threaded Executor
-  add_benchmark_executable(autoware_default_staticsinglethreaded
-    src/ros2/executor/autoware_default_staticsinglethreaded.cpp)
-
   # Prioritized Executor
   add_benchmark_executable(autoware_default_prioritized
     src/ros2/executor/autoware_default_prioritized.cpp)
